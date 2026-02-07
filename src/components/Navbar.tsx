@@ -40,9 +40,9 @@ export function Navbar() {
   });
 
   return (
-    <BootstrapNavbar expand="lg" className="bg-body-tertiary" fixed="top">
+    <BootstrapNavbar expand="lg" className="customnav" fixed="top">
       <Container>
-        <BootstrapNavbar.Brand>
+        <BootstrapNavbar.Brand as={Link} to='/'>
           {import.meta.env.VITE_TEAM_NAME}
         </BootstrapNavbar.Brand>
         <BootstrapNavbar.Toggle aria-controls="basic-navbar-nav" />

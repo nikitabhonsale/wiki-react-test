@@ -1,48 +1,50 @@
-import { Inspirations, InspirationLink } from "../components/Inspirations";
+import { TableOfContents } from "../components/TableOfContents";
+import { useTableOfContents } from "../hooks/useTOC";
 
 export function Education() {
-  const links: InspirationLink[] = [
-    { year: 2024, teamName: "CityU-HongKong", pageName: "education" },
-    { year: 2024, teamName: "CJUH-JLU-China", pageName: "education" },
-    { year: 2024, teamName: "Keystone", pageName: "education" },
-    { year: 2024, teamName: "Stanford", pageName: "education" },
-    { year: 2024, teamName: "GEMS-Taiwan", pageName: "education" },
-    { year: 2024, teamName: "Heidelberg", pageName: "education" },
-  ];
+  const headings = useTableOfContents();
 
   return (
-    <>
-      <div className="row mt-4">
-        <div className="col">
-          <div className="bd-callout bd-callout-info">
-            <h4>Best Education</h4>
+    <div className="row mt-4">
+      {/* TOC column */}
+      <TableOfContents nestedHeadings={headings} />
+
+      {/* Content column */}
+      <div className="col-12 col-md-8 col-lg-9">
+        <section className="row mt-4">
+          <div className="col">
+            <div className="bd-callout bd-callout-info">
+              <h4>Best Education</h4>
+              <p>
+                Innovative educational tools and outreach activities have the
+                ability to establish a two-way dialogue with new communities by
+                discussing public values and the science behind synthetic biology.
+                How have you developed new opportunities to include more people in
+                shaping synthetic biology?
+              </p>
+              <hr />
+              <p>
+                Visit the{" "}
+                <a href="https://competition.igem.org/judging/special-prizes">
+                  Special Prizes page
+                </a>{" "}
+                for more information.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section className="row mt-4">
+          <div className="col">
+            <h2 id="shyaam-was-here">hello</h2>
             <p>
-              Innovative educational tools and outreach activities have the
-              ability to establish a two-way dialogue with new communities by
-              discussing public values and the science behind synthetic biology.
-              How have you developed new opportunities to include more people in
-              shaping synthetic biology? Education activities do not have to be
-              directly related to your project but may look at wider issues of
-              iGEM or synthetic biology. Education activities must promote
-              scientific learning and avoid simply proselytizing or marketing
-              synthetic biology and/or iGEM. Document your approach, and what
-              was learned by everyone involved, to compete for this award.
-            </p>
-            <hr />
-            <p>
-              Visit the{" "}
-              <a href="https://competition.igem.org/judging/special-prizes">
-                Special Prizes page
-              </a>{" "}
-              for more information.
+              Morbi bibendum eros nec risus gravida venenatis. Proin tristique
+              nunc ac placerat laoreet. Nulla nec turpis placerat, pharetra felis
+              eu, imperdiet arcu.
             </p>
           </div>
-        </div>
+        </section>
       </div>
-
-      <div className="row mt-4">
-        <Inspirations inspirationLinkList={links} />
-      </div>
-    </>
+    </div>
   );
 }

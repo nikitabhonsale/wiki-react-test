@@ -19,6 +19,9 @@ import {
   Plant,
   Software,
   Sustainability,
+  NewPage,
+  Nikita,
+  Rocky,
 } from "./contents";
 
 interface Base {
@@ -44,7 +47,7 @@ const Pages: (Page | Folder)[] = [
     title: "Home",
     path: "/",
     component: Home,
-    lead: "Your iGEM Journey Begins Here! We wish you a successful and rewarding season!",
+    lead: "this is where i make edits to the content on the home page",
   },
   {
     name: "Team",
@@ -201,6 +204,32 @@ const Pages: (Page | Folder)[] = [
         path: "/sustainability",
         component: Sustainability,
         lead: "Describe how you have evaluated your project ideas against one or more of the SDGs.",
+      },
+    ],
+  },
+  {
+    name: "New Page",
+    title: "New Page",
+    path: "/newpage", 
+    component: NewPage,
+    lead: "i wonder if this works",
+  },
+  {
+    name: "people",
+    folder: [
+      {
+        name: "Nikita",
+        title: "Nikita",
+        path: "/nikita",
+        component: Nikita,
+        lead: "rocky's older interspecies sister."
+      },
+      {
+        name: "Rocky",
+        title: "Rocky", 
+        path: "/rocky",
+        component: Rocky,
+        lead: "the light of my life."
       },
     ],
   },

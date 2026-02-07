@@ -34,7 +34,7 @@ export function Members() {
               advisors.
             </li>
           </ul>
-          <div className="bd-callout bd-callout-info">
+          <div className="bd-callout bd-callout-warning">
             <strong>Important:</strong> Remember that your wiki will be archived
             and remain publicly accessible. Be mindful of the personal
             information you share. Avoid posting sensitive details. Be sure

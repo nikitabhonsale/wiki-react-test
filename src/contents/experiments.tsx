@@ -1,39 +1,32 @@
-import { Inspirations, InspirationLink } from "../components/Inspirations";
+import { TableOfContents } from "../components/TableOfContents";
+import { useTableOfContents } from "../hooks/useTOC";
 
 export function Experiments() {
-  const links: InspirationLink[] = [
-    { year: 2024, teamName: "Heidelberg", pageName: "experiments" },
-    { year: 2024, teamName: "Marburg", pageName: "experiments" },
-    { year: 2024, teamName: "EPFL", pageName: "experiments" },
-    { year: 2023, teamName: "Estonia-TUIT", pageName: "experiments" },
-  ];
-
+  const headings = useTableOfContents();
   return (
     <>
       <div className="row mt-4">
-        <div className="col-lg-8">
-          <h2>What Should this Page Contain?</h2>
-          <hr />
-          <p>
-            Provide comprehensive, step-by-step protocols for all experiments
-            conducted. Include a list of materials, reagents, and equipment
-            used. Specify concentrations, volumes, incubation times,
-            temperatures, and other critical parameters. Document any
-            modifications or optimizations made to standard protocols.
-          </p>
-          <p>
-            Explain the purpose of each experiment and its relevance to your
-            project goals. Describe the experimental design, including controls
-            and replicates. Provide a clear rationale for the chosen methods and
-            approaches.
-          </p>
-          <p>
-            Document any troubleshooting steps taken and optimizations made
-            during the experimental process. Share any lessons learned that
-            could benefit future teams.
-          </p>
+         <TableOfContents nestedHeadings={headings} />
+        <div className="col-12 col-md-8 col-lg-9">
+          <section className="row mt-4">
+            <h2 id="unique-name-per-header">actual header</h2>
+            <p>
+              insert content here!
+            </p>
+          </section>
+          <section className="row mt-4">
+            <h2 id="unique-name-per-header2">actual header, pt 2</h2>
+            <p>
+              Donec molestie risus non metus fringilla pretium. Quisque tempor quis 
+              magna ut rhoncus. Curabitur et velit consequat, mattis justo a, 
+              consectetur mi. Donec ut mauris efficitur, semper leo sed, pharetra magna. 
+              Proin sollicitudin metus id quam malesuada viverra. Duis porttitor massa at 
+              enim sollicitudin vulputate. Sed sed metus nec justo commodo sollicitudin. 
+              Fusce accumsan non dui in auctor. Suspendisse a ipsum eu arcu posuere 
+              condimentum a nec dui. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </p>
+          </section>
         </div>
-        <Inspirations inspirationLinkList={links} />
       </div>
     </>
   );

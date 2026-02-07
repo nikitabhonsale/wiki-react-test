@@ -12,7 +12,7 @@ export function Entrepreneurship() {
       <div className="row mt-4">
         <div className="col">
           <div className="bd-callout bd-callout-info">
-            <h4>Best Entrepreneurship</h4>
+            <h4>Best Entrepreneurship!</h4>
             <p>
               The Best Entrepreneurship Prize recognizes exceptional effort to
               build a business case and commercialize an iGEM project. This

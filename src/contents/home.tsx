@@ -18,34 +18,26 @@ export function Home() {
     <>
       <div className="row">
         <div className="col">
-          <h2>Essential First Steps</h2>
+          <h2>on each .tsx page in src/containers/pageName.tsx</h2>
           <hr />
           <p>
-            Familiarize yourself with the official iGEM competition rules,
-            policies, and judging criteria:
+            main content can go in literal html code as shown here. its all in this return part of
+            the function youre exporting as part of the core js. other features: 
           </p>
           <ul>
             <li>
-              Carefully review the{" "}
+              this is how you add a{" "}
               <a
-                href="https://competition.igem.org/deliverables/team-wiki"
+                href="https://vsco.co/kneekeytaugh/gallery"
                 target="_blank"
               >
-                Wiki Requirements page
+                link.
               </a>{" "}
-              to ensure your wiki meets all necessary standards for judging and
-              awards.
+              theres curly brackets, double quotations and a space in the middle before and after the a tag.
+              turns out, those are just spaces.
             </li>
             <li>
-              Understand the criteria and required wiki pages for Gold, Silver,
-              and Bronze Medals on the{" "}
-              <a
-                href="https://competition.igem.org/judging/medals"
-                target="_blank"
-              >
-                Medals page
-              </a>
-              .
+              i wonder where the css for all this code goes. we're going to have to find a page there.
             </li>
             <li>
               Explore the various Project Prizes and their corresponding wiki
@@ -72,7 +64,7 @@ export function Home() {
           </ul>
         </div>
       </div>
-      <div className="row mt-4">
+      <div className="row mt-5">
         <div className="col">
           <h2>Building Your Wiki</h2>
           <hr />

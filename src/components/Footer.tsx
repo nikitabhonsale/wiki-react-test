@@ -9,7 +9,14 @@ export function Footer() {
     <footer className="pt-5 pb-5 footer py-5 mt-5 bg-dark text-white">
       <div className="container">
         <div className="row mb-4">
-          <div className="col-lg-6 col-xs-12">
+          <div className="col-lg-3 col-xs-12">
+            <img
+              src={`${import.meta.env.BASE_URL}trial.jpeg`}
+              alt={`${teamName} logo`}
+              className="img-fluid"
+            />
+          </div>
+          <div className="col-lg-3 col-xs-12">
             <h4 className="mb-3">Heading</h4>
             <p>
               Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam ac

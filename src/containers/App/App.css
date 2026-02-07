@@ -1,17 +1,50 @@
+.zalando-sans-expanded-mbm {
+  font-family: "Zalando Sans Expanded", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
 body {
   padding-top: 56px;
 }
-
+.customnav{
+  background-color: #dda15e;
+}
 .left-aligned {
   margin-left: auto;
 }
+
+.toc-sticky {
+  position: sticky;
+  top: 6rem; /* adjust for your navbar height */
+  max-height: calc(100vh - 6rem);
+  overflow-y: auto;
+  padding-right: 1rem;
+}
+
 
 .bg-dark {
   background-color: #343a40 !important;
 }
 
 .bg-hero {
-  background-color: #45b06cff;
+  background-image: url("../../../pinkwbottle-removebg-preview.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  aspect-ratio: 2000/600;
+}
+
+.bg-hero h1, .b-hero p{
+  font-family: "Zalando Sans Expanded", sans-serif;
+  color: black;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 /* CALLOUT */
@@ -41,15 +74,15 @@ body {
 }
 
 .bd-callout-info {
-  border-left-color: #5bc0de;
+  border-left-color: #bc6c25;
 }
 
 .bd-callout-warning {
-  border-left-color: #f0ad4e;
+  border-left-color: #764f18;
 }
 
 .bd-callout-danger {
-  border-left-color: #d9534f;
+  border-left-color: #e9140d;
 }
 
 /* footer */
@@ -57,9 +90,16 @@ footer a {
   color: white;
   font-weight: bold;
   text-decoration: none;
+  font-style: italic;
 }
 
 footer a:hover {
-  color: white;
+  color: rgb(225, 165, 165);
   text-decoration: underline;
 }
+
+.footer img {
+  max-width: 150px;
+  height: auto;
+}
+
